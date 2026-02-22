@@ -1,0 +1,598 @@
+﻿:root {
+            --ast-global-color-0: #0170B9;
+            --ast-global-color-1: #3a3a3a;
+            --ast-global-color-2: #3a3a3a;
+            --ast-global-color-3: #4B4F58;
+            --ast-global-color-4: #F5F5F5;
+            --ast-global-color-5: #FFFFFF;
+            --ast-global-color-6: #E5E5E5;
+            --ast-global-color-7: #424242;
+            --ast-global-color-8: #000000;
+            --ast-border-color: var(--ast-global-color-6);
+        }
+
+        html {
+            font-size: 100%;
+        }
+
+        body,
+        input,
+        textarea,
+        button {
+            font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen-Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif;
+            font-size: 16px;
+            line-height: 1.6em;
+            color: var(--ast-global-color-3);
+        }
+
+        a {
+            color: #00a3d9;
+        }
+
+        a:hover {
+            color: var(--ast-global-color-1);
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-weight: 600;
+            color: var(--ast-global-color-2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.4em;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+
+        #page {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        #content {
+            flex-grow: 1;
+        }
+
+        .ast-container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 2em;
+        }
+
+        .entry-content {
+            padding: 2em 0;
+        }
+
+        .entry-content p {
+            margin-bottom: 1em;
+        }
+
+        /* Header */
+        .main-header-bar {
+            background: #fff;
+            border-bottom: 1px solid var(--ast-global-color-6);
+            padding: 15px 0;
+        }
+
+        .site-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .site-title a {
+            color: var(--ast-global-color-2);
+            text-decoration: none;
+        }
+
+        .ast-primary-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-links a {
+            margin-left: 1.5em;
+            text-decoration: none;
+            color: var(--ast-global-color-3);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #00a3d9;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #eeeeee;
+            border-top: 1px solid var(--ast-global-color-6);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .footer-links a {
+            margin: 0 0.8em;
+            color: var(--ast-global-color-3);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: #00a3d9;
+        }
+
+        /* Top bar */
+        .top-cta-bar {
+            background-color: white;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .top-cta-bar button {
+            display: inline-block;
+            min-width: 10%;
+            padding: 0 30px;
+            min-height: 6vh;
+            background-color: #f8c42f;
+            margin: 0 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* Contact info boxes */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5em;
+            margin: 2em 0;
+        }
+
+        .contact-card {
+            background: var(--ast-global-color-4);
+            border: 1px solid var(--ast-global-color-6);
+            border-radius: 6px;
+            padding: 1.5em;
+            text-align: center;
+        }
+
+        .contact-card .icon {
+            font-size: 2rem;
+            margin-bottom: 0.5em;
+        }
+
+        .contact-card h3 {
+            margin: 0 0 0.5em;
+            font-size: 1.1rem;
+        }
+
+        .contact-card a {
+            color: #00a3d9;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact form */
+        .contact-form {
+            max-width: 600px;
+            margin: 2em auto;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 0.3em;
+            font-weight: 500;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid var(--ast-global-color-6);
+            border-radius: 4px;
+            margin-bottom: 1.2em;
+            box-sizing: border-box;
+            background: #fff;
+            color: var(--ast-global-color-3);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #00a3d9;
+            outline: none;
+        }
+
+        .contact-form textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form button[type="submit"] {
+            background-color: #00a3d9;
+            color: #fff;
+            border: none;
+            padding: 14px 36px;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .contact-form button[type="submit"]:hover {
+            background-color: var(--ast-global-color-1);
+        }
+
+        @media (max-width: 921px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+/* ═══════════════════════════════════ */
+
+:root {
+            --ast-global-color-0: #0170B9;
+            --ast-global-color-1: #3a3a3a;
+            --ast-global-color-2: #3a3a3a;
+            --ast-global-color-3: #4B4F58;
+            --ast-global-color-4: #F5F5F5;
+            --ast-global-color-5: #FFFFFF;
+            --ast-global-color-6: #E5E5E5;
+            --ast-global-color-7: #424242;
+            --ast-global-color-8: #000000;
+            --ast-border-color: var(--ast-global-color-6);
+        }
+
+        html {
+            font-size: 100%;
+        }
+
+        body,
+        button,
+        input,
+        select,
+        textarea {
+            font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen-Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif;
+            font-size: 16px;
+            line-height: 1.6em;
+            color: var(--ast-global-color-3);
+        }
+
+        a {
+            color: #00a3d9;
+        }
+
+        a:hover {
+            color: var(--ast-global-color-1);
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-weight: 600;
+            color: var(--ast-global-color-2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.4em;
+        }
+
+        h2 {
+            font-size: 1.875rem;
+            line-height: 1.25em;
+            margin-top: 1.5em;
+        }
+
+        #page {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        #content {
+            flex-grow: 1;
+        }
+
+        .ast-container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 2em;
+        }
+
+        .entry-content {
+            padding: 2em 0;
+        }
+
+        .entry-content p {
+            margin-bottom: 1em;
+        }
+
+        .entry-content ul {
+            margin: 0.5em 0 1em 1.5em;
+        }
+
+        .entry-content ul li {
+            margin-bottom: 0.4em;
+        }
+
+        .main-header-bar {
+            background: #fff;
+            border-bottom: 1px solid var(--ast-global-color-6);
+            padding: 15px 0;
+        }
+
+        .site-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .site-title a {
+            color: var(--ast-global-color-2);
+            text-decoration: none;
+        }
+
+        .ast-primary-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-links a {
+            margin-left: 1.5em;
+            text-decoration: none;
+            color: var(--ast-global-color-3);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #00a3d9;
+        }
+
+        .site-footer {
+            background: #eeeeee;
+            border-top: 1px solid var(--ast-global-color-6);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .footer-links a {
+            margin: 0 0.8em;
+            color: var(--ast-global-color-3);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: #00a3d9;
+        }
+
+        button {
+            background-color: #00a3d9;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: var(--ast-global-color-1);
+        }
+
+        .top-cta-bar {
+            background-color: white;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .top-cta-bar button {
+            display: inline-block;
+            min-width: 10%;
+            padding: 0 30px;
+            min-height: 6vh;
+            background-color: #f8c42f;
+            margin: 0 10px;
+        }
+
+        @media (max-width: 921px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+/* ═══════════════════════════════════ */
+
+:root {
+            --ast-global-color-0: #0170B9;
+            --ast-global-color-1: #3a3a3a;
+            --ast-global-color-2: #3a3a3a;
+            --ast-global-color-3: #4B4F58;
+            --ast-global-color-4: #F5F5F5;
+            --ast-global-color-5: #FFFFFF;
+            --ast-global-color-6: #E5E5E5;
+            --ast-global-color-7: #424242;
+            --ast-global-color-8: #000000;
+            --ast-border-color: var(--ast-global-color-6);
+        }
+
+        html {
+            font-size: 100%;
+        }
+
+        body,
+        button,
+        input,
+        select,
+        textarea {
+            font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen-Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif;
+            font-size: 16px;
+            line-height: 1.6em;
+            color: var(--ast-global-color-3);
+        }
+
+        a {
+            color: #00a3d9;
+        }
+
+        a:hover {
+            color: var(--ast-global-color-1);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-weight: 600;
+            color: var(--ast-global-color-2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.4em;
+        }
+
+        h2 {
+            font-size: 1.875rem;
+            line-height: 1.25em;
+            margin-top: 1.5em;
+        }
+
+        h3 {
+            font-size: 1.5625rem;
+            line-height: 1.2em;
+            margin-top: 1.2em;
+        }
+
+        #page {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        #content {
+            flex-grow: 1;
+        }
+
+        .ast-container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 2em;
+        }
+
+        .entry-content {
+            padding: 2em 0;
+        }
+
+        .entry-content p {
+            margin-bottom: 1em;
+        }
+
+        .entry-content ul {
+            margin: 0.5em 0 1em 1.5em;
+        }
+
+        .entry-content ul li {
+            margin-bottom: 0.4em;
+        }
+
+        /* Header */
+        .main-header-bar {
+            background: #fff;
+            border-bottom: 1px solid var(--ast-global-color-6);
+            padding: 15px 0;
+        }
+
+        .site-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .site-title a {
+            color: var(--ast-global-color-2);
+            text-decoration: none;
+        }
+
+        .ast-primary-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-links a {
+            margin-left: 1.5em;
+            text-decoration: none;
+            color: var(--ast-global-color-3);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #00a3d9;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #eeeeee;
+            border-top: 1px solid var(--ast-global-color-6);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .footer-links a {
+            margin: 0 0.8em;
+            color: var(--ast-global-color-3);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: #00a3d9;
+        }
+
+        /* Buttons */
+        button,
+        .ast-button {
+            background-color: #00a3d9;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: var(--ast-global-color-1);
+        }
+
+        /* Login/Register bar */
+        .top-cta-bar {
+            background-color: white;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .top-cta-bar button {
+            display: inline-block;
+            min-width: 10%;
+            padding: 0px 30px;
+            min-height: 6vh;
+            background-color: #f8c42f;
+            margin: 0 10px;
+        }
+
+        @media (max-width: 921px) {
+            .nav-links {
+                display: none;
+            }
+        }
